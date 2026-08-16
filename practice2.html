@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flex Layout</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#333;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+    border:2px solid white;
+}
+.row{
+    display:flex;
+}
+.section{
+    flex:1;
+    border:1px solid white;
+    color:white;
+    padding:15px;
+}
+
+.header{
+    height:80px;
+}
+
+
+.middle{
+    height:180px;
+}
+
+.footer{
+    height:80px;
+}
+
+
+.middle .section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+.small-box{
+    width:120px;
+    height:120px;
+    background:#1ea7ff;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    font-weight:bold;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.4);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="row header">
+
+        <div class="section">
+            <h2>Logo</h2>
+        </div>
+
+        <div class="section">
+            <h2>Links</h2>
+        </div>
+
+    </div> 
+
+    <div class="row middle">
+        <div class="section">
+            <div class="small-box">
+                Small<br>Square Box
+            </div>
+        </div>
+        <div class="section">
+            <div class="small-box">
+                Small<br>Square Box
+            </div>
+        </div>
+    </div>
+    <div class="row footer">
+
+        <div class="section">
+            <h2>Footer 1</h2>
+        </div>
+        <div class="section">
+            <h2>Footer 2</h2>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

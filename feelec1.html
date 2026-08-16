@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Brahmbidh kaur"/>    
+    <title>Grid</title>
+    <link rel="stylesheet" href=""/>
+    <style>
+       /* @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap"); */
+*{ 
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+    min-height:100dvh;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 16px;
+    background-color: beige;
+    color:white;
+}
+/* section{
+padding:50px;
+} */
+.Box{
+    background-color: rgb(218, 157, 122);
+    color:white;
+    padding:1rem;
+}
+/* here c means container gc=grid container */
+.gc{
+display:grid;
+gap:0.5rem;
+/* specific width of columns */
+grid-template-columns: 150px 250px;
+/* specific height of rows */
+grid-template-rows: repeat(3,150px);
+/* center whole grid */
+place-content:center;
+}
+
+@media(min-width:767px){
+.gc{
+grid-template-columns: 200px 200px 200px ;
+grid-template-rows: 200px 200px;
+}
+}
+@media (min-width:1024px){
+.gc{
+grid-template-columns: repeat(4, 250px);
+grid-template-rows: repeat(2, 250px);
+}
+}
+#m6{
+grid-column: 2/-1;
+}
+
+
+ 
+
+    </style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+<section  class="Box"  style="height:10vh">
+<span style="font-size:2.5rem;margin-right:1rem;">&#9812</span>header/nav bar
+</section>
+
+<section class="Box gc" style="height: 80vh; background-color: beige;">
+<main class="Box" id="m1">Content 1</main>
+<main class="Box" id="m2">Content 2</main>
+<main class="Box" id="m3">Content 3</main>
+<main class="Box" id="m4">Content 4</main>
+<main class="Box" id="m5">Content 5</main>
+<main class="Box" id="m6">Content 6</main>
+
+</section>
+
+
+
+
+
+<section class="Box"
+style="position:absolute; bottom:0; left: 0vh; height:10vh;width:100%;">
+
+Footer
+</section>
+<script>
+
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>flex Layout</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+        }
+
+        .container {
+            width: 80%;
+            height: 80%;
+            border: 2px solid black;
+        }
+
+        /* Top box */
+        .top {
+            height: 12%;
+            border-bottom: 2px solid black;
+        }
+        .middle {
+            height: 68%;
+            display: flex;
+        }
+        .left {
+            width: 50%;
+            border-right: 2px solid black;
+            position: relative;
+        }
+        .right {
+            width: 50%;
+            position: relative;
+        }
+        .box1 {
+            width: 100px;
+            height: 75px;
+            background-color: deepskyblue;
+            position: absolute;
+            top: 45%;
+            left: 45%;
+        }
+        .box2 {
+            width: 100px;
+            height: 75px;
+            background-color: deepskyblue;
+            position: absolute;
+            top: 58%;
+            left: 55%;
+        }
+        .footer {
+            height: 20%;
+            display: flex;
+            border-top: 2px solid black;
+        }
+
+        .footer1 {
+            width: 50%;
+            border-right: 2px solid black;
+            padding: 5px;
+        }
+        .footer2 {
+            width: 50%;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top">Top
+        </div>
+        <div class="middle">
+            <div class="left">
+                Left
+                <div class="box1"></div>
+            </div>
+            <div class="right">
+                Right
+                <div class="box2"></div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer1">
+                Footer
+            </div>
+            <div class="footer2">
+                Footer2
+            </div>
+        </div>
+    </div>
+</body>
+</html>

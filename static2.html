@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Layout</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    height:100vh;
+    background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80") no-repeat center center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:30px;
+    font-family:Arial, sans-serif;
+}
+.top-box{
+    width:100%;
+    height:120px;
+    background:rgba(255,255,255,0.8);
+    border:2px solid #fff;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    font-weight:bold;
+}
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+.box{
+    flex:1;
+    height:180px;
+    background:rgba(255,255,255,0.8);
+    border:2px solid #fff;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+}
+@media (max-width:768px){
+    .bottom{
+        flex-direction:column;
+    }
+    .box{
+        height:120px;
+    }
+    .top-box{
+        height:90px;
+        font-size:24px;
+    }
+}
+</style>
+</head>
+<body>
+<div class="top-box">
+    Top Box
+</div>
+<div class="bottom">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+</div>
+
+</body>
+</html>
