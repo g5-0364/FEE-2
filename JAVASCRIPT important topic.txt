@@ -1,0 +1,61 @@
+JAVASCRIPT important topic
+JS 
+ Functions
+ UI 
+ Web Application
+ map
+ filter
+ React
+ Components
+ Props
+ State
+ Buttons
+ onClick
+ Links
+ Router
+ Multipages
+ Nested Routes
+ Forms and validation
+ Forms
+ onSubmit
+ Validation
+ State management
+ Global State
+ Zustand
+ Design and user experience
+ UX 
+ CSS
+
+
+JS(javascript) provides the foundation of react development it uses components, props and state to build interactive user interfaces. Event handling manages button click and links. it helps make a page more interactive and more useable to the user 
+
+
+
+2 most important topics 
+DOM (Document Object Model) allows JavaScript to modify, access, add, or delete HTML elements dynamically. It makes web pages responsive and interactive by responding to user actions and events.
+
+Keywords: HTML elements, DOM manipulation, event handling
+
+
+
+Asynchronous JavaScript allows tasks to execute without blocking other operations. Promises, async, and await are important concepts that help handle asynchronous operations such as API requests and fetching data.
+
+Keywords: Promises, async functions, await keyword
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
