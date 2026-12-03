@@ -1,0 +1,133 @@
+Q1. describe any three Apps u have created in class(what is app i learned there)
+
+1.Movie browser aap
+Technologies: React.js, JavaScript, CSS,API
+Used React components to structure the application.
+Used useState to manage movie data and search input.
+Used useEffect to fetch movie data when the application loads.
+Used JavaScript's map() to display movie cards and filter() to search movies by title.
+Used CSS Grid and Flexbox to create a responsive movie poster layout.
+Designed a dark-themed interface with a navigation bar, search bar and logout button.
+
+
+2. Shopping application
+Technologies: React.js, JavaScript, CSS
+Used React components to create product cards.
+Used JavaScript to store and display product information.
+Used map() to render multiple products dynamically.
+Used CSS to style product images, cards, buttons, and layouts.
+Created a simple product browsing interface with three types of jeans.
+
+
+3. Car Image Carousel
+Technologies: HTML, CSS, JavaScript, React.js
+Developed an interactive car image carousel featuring a center-focused layout where the currently selected car is 
+displayed prominently, while the previous and next cars remain partially visible on either side.
+
+Created a horizontal image carousel displaying multiple cars.
+Highlighted the currently selected car in the center.
+Displayed partial previews of the previous and next cars.
+Used JavaScript to handle carousel navigation.
+Used CSS transitions and transforms for smooth animations and visual effects.
+Used React state to track the currently selected image.
+
+4. A simple frontend login page
+Technologies: HTML, CSS, JavaScript
+Created a login form with username/email and password fields.
+Used CSS for styling, alignment, and spacing.
+Used JavaScript for basic form interaction.
+Designed a clean and simple user interface.
+
+
+
+
+Q2.Ques/Answers
+
+1. Routing- Routing is the process of navigating bw different pages or
+components of a web application without reloading the whole website.
+
+we use it to navigate between different pages
+Switches components without the whole website refreshing.
+Makes navigation faster and smoother
+
+
+2. Global State Management
+Global State Management is a way of managing and sharing data across multiple components of a 
+React application without passing props manually through every component.
+
+In simple words, it allows different components to access and update the same data.
+
+Share data: Multiple components can access the same information.
+Avoid prop drilling: No need to pass props through multiple components.
+Centralized data: Manage application data in one place.
+Easy updates: When global state changes, the relevant components update automatically.
+
+3. Notification
+Notifications are small messages displayed to users to provide feedback about an action 
+performed in an application.
+
+For example:
+- Login successful.
+- Product added to cart.
+- Data saved successfully.
+- Something went wrong.
+- Item deleted successfully.
+
+
+4. Pagination
+Pagination is a technique used to divide a large amount of data into smaller pages instead of 
+displaying all the data on a single page.
+
+Better performance: Displays fewer records at a time.
+Easy navigation: Users can move between pages.
+Better user experience: Avoids displaying too much information together.
+Organized data: Divides large datasets into manageable sections.
+
+
+5. API
+API (Application Programming Interface) is a way for two different software applications to 
+communicate and exchange data with each other.
+
+React is used to build the user interface.
+JavaScript handles the API request.
+The fetched data is displayed on your webpage.
+
+
+6. Supabase
+Supabase is an open-source  platform that provides backend features 
+such as databases, authentication, storage, and APIs for web applications.
+
+Database: Store application data in a PostgreSQL database.
+Authentication: Manage user login and registration.
+Storage: Store images, documents and other files.
+API: Communicate with the database through APIs.
+Real-time updates: Receive database changes in real time.
+
+
+7. Authentication system
+Authentication is the process of verifying the identity of a user before allowing them to
+access an application. In simple words, authentication checks whether the user is actually who 
+they claim to be.
+
+Security: Protects user accounts from unauthorized access.
+User identification: Identifies who is using the application.
+Access control: Allows only authorized users to access certain pages.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
